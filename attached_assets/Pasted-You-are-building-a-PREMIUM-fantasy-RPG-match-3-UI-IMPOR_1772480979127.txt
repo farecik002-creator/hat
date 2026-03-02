@@ -1,0 +1,180 @@
+You are building a PREMIUM fantasy RPG match-3 UI.
+
+IMPORTANT:
+This task is ONLY UI DESIGN.
+NO GAME MECHANICS.
+NO MATCH LOGIC.
+NO DAMAGE SYSTEM.
+NO ANIMATIONS (except subtle CSS glow).
+NO CHARACTER IMAGE.
+NO PLACEHOLDER AVATAR.
+NO COMBAT CODE.
+
+This is purely a high-end visual interface build.
+
+=====================================
+GOAL
+=====================================
+
+Replicate a layout similar to a high-quality fantasy mobile RPG:
+
+TOP → Enemy section
+MIDDLE → Grid + Empty Hero Panel (right side)
+BOTTOM → Player status bars
+
+Everything must look premium, polished, glossy and fantasy-themed.
+
+=====================================
+1) TOP SECTION – ENEMY AREA
+=====================================
+
+Centered at top:
+
+- Enemy Name: "Abyssal Knight"
+- Level text: "Lv.1"
+
+Below it:
+- Large red HP bar
+- Text inside: 114 / 114
+- Gold decorative fantasy border
+- Glossy gradient red fill
+- Subtle glow effect
+- Dark transparent background panel behind the entire enemy section
+- Must look like a boss bar from a fantasy RPG
+
+The enemy section must be visually separated from the rest using spacing and decorative borders.
+
+=====================================
+2) MIDDLE SECTION – MAIN AREA
+=====================================
+
+Horizontal layout using Flexbox or CSS Grid.
+
+LEFT SIDE:
+-------------------------------------
+- 8x8 match-3 board
+- Perfect square container
+- All tiles equal size
+- Grid must NEVER overflow
+- Board must have glowing gold fantasy frame
+- Inner background dark magical purple/blue
+
+Tiles:
+- Randomly generate 5 types using JS:
+    1) Red Heart
+    2) Blue Diamond
+    3) Green Triangle
+    4) Yellow Star
+    5) Purple Orb
+
+Tiles must:
+- Be glossy
+- Have inner highlight
+- Have subtle outer glow
+- Look like polished magical gems
+- Have rounded edges
+- Have depth using shadows
+- Be visually high quality (NOT flat design)
+
+NO dragging.
+NO matching.
+NO clicking logic.
+Just render them randomly.
+
+RIGHT SIDE:
+-------------------------------------
+EMPTY HERO PANEL
+
+IMPORTANT RULES:
+- Must be same height as the grid.
+- Must NOT overlap the grid.
+- Must NOT push the grid.
+- Must NOT contain any character image.
+- Must be completely empty inside.
+
+Design requirements:
+- Purple magical gradient background
+- Subtle glow border
+- Decorative frame
+- At bottom center: glowing circular platform
+- Platform should look like a summoning circle
+- No avatar inside it.
+
+This area is reserved for future character PNG insertion.
+Do NOT insert placeholder images.
+
+=====================================
+3) BOTTOM SECTION – PLAYER AREA
+=====================================
+
+Below the grid area:
+
+Show:
+
+- Player Lv.1
+
+Three Bars:
+
+1) Shield Bar
+   - Gold color
+   - Text: 0 / 50
+
+2) HP Bar
+   - Green color
+   - Text: 100 / 100
+
+3) EXP Bar
+   - Blue or yellow color
+   - Text: 0 / 100
+
+Bars must:
+- Be glossy
+- Have fantasy border
+- Have smooth gradient fill
+- Text centered inside
+- Slight glow
+
+Below bars:
+- Two large fantasy buttons:
+   - HEAL (0%)
+   - SKILL (0%)
+
+Buttons:
+- Gold frame
+- Dark interior
+- Subtle glow
+- Hover effect (CSS only)
+
+=====================================
+GLOBAL DESIGN RULES
+=====================================
+
+- Dark fantasy theme
+- Background should feel like night castle environment
+- Use deep blues, purples and gold accents
+- Everything must feel premium, not minimal
+- Use shadows, gradients, glow
+- No external libraries
+- No frameworks
+- No images required
+- No canvas
+- Clean file structure:
+
+Deliver:
+- index.html
+- style.css
+- script.js (ONLY for random tile generation)
+
+=====================================
+CRITICAL RESTRICTIONS
+=====================================
+
+- Do NOT implement gameplay.
+- Do NOT implement match detection.
+- Do NOT implement animations beyond subtle glow.
+- Do NOT place any hero image.
+- Do NOT change layout structure.
+- Do NOT simplify design.
+- Focus entirely on visual fidelity and layout precision.
+
+This is a high-end UI build only.
